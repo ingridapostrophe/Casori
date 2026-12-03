@@ -33,10 +33,11 @@ Règles :
 
 - Ingrid veut intervenir le moins possible. Les épingles sont programmées directement dans Metricool (autoPublish: true, pas de brouillon), 2 à 3 par jour (12h30, 17h30, 20h30), quand leur format et leurs textes reprennent un modèle déjà validé. Un nouveau format ou une nouvelle accroche est d'abord montré à Ingrid.
 - Images : dossier Drive « Casorí - Pinterest » (id 1XrozNd5QamboUEKfEPAeuuAyxhgGdxFT), partagé par Ingrid en « tous ceux qui ont le lien » (nécessaire pour Metricool). Y déposer chaque nouvelle épingle.
-- Tableau « Site de mariage » : boardId 219339513041304948. Tableau « Palettes de couleurs mariage » : boardId 219339513041304979. Les autres tableaux sont créés par Ingrid au moment où leurs épingles sont prêtes (Metricool ne crée pas de tableau) : la prévenir.
+- Tableau « Site de mariage » : boardId 219339513041304948. Tableau « Palettes de couleurs mariage » : boardId 219339513041304979. Tableau « Organiser son mariage » : boardId 219339513041305262 (créé le 3 décembre). Modèle « conseils » validé : `pinterest/conseils/` (1000x1500, crème, liste numérotée ou rétroplanning), reproductible sans nouvelle validation. Les autres tableaux sont créés par Ingrid au moment où leurs épingles sont prêtes (Metricool ne crée pas de tableau) : la prévenir.
 - Noter chaque épingle dans `data/suivi/publications` du tableau de bord (reseau Pinterest, statut programmée puis publiée).
 
 ## Publié
 
 - 4 au 8 décembre 2026 : série des 5 univers (Floral, Tramonto, Minimalist, Dolce Vita, Catalan) dans « Site de mariage », lien casori.fr/formules.html.
 - 4 et 5 décembre 2026 : les 4 palettes de l'Atelier (Bordeaux, Sauge, Terracotta, Méditerranée) dans « Palettes de couleurs mariage », lien casori.fr/atelier/. Modèle : `communication/pinterest/palette-modele.html` + `serie-palettes.js` (captures du modèle via `capture-modele.js`).
+- Conseils (autoPublish) : Quand envoyer ses faire-part 04/12 15h (Organiser son mariage, lien formules) ; Que mettre sur son site de mariage 05/12 15h (Site de mariage, lien atelier) ; Rétroplanning 06/12 12h30 (Organiser son mariage, lien atelier).
