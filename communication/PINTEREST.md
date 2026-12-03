@@ -7,7 +7,7 @@ Rappel : on ne met pas en avant les langues comme argument. Pinterest vise un pu
 
 - Photo : `communication/pinterest/profil-C-monogramme.png` (choisie par Ingrid le 3 décembre 2026). Profil créé avec la description et les tableaux ci-dessous.
 - Nom affiché : « Casorí · Faire-part et site de mariage » (version courte si trop long : « Casorí · Faire-part mariage »).
-- Site : https://casori.fr (à revendiquer : Paramètres > Comptes revendiqués > Site web > balise HTML).
+- Site : https://casori.fr, revendiqué et validé le 3 décembre 2026 (fichier `site-vitrine/pinterest-5c539.html`, à garder dans chaque zip).
 - Bio :
 
 > Faire-part et sites de mariage sur mesure. Ici : inspirations de faire-part, palettes de couleurs, idées de papeterie et conseils pour organiser votre mariage sereinement. Envie d'un site de mariage simple et joli ? Créez-le vous-mêmes en ligne avec l'Atelier Casorí, dès 49 €. Fait avec soin à Perpignan.
