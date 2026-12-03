@@ -12,7 +12,7 @@ Langue de travail : français. Toujours utiliser des tirets simples (-), jamais 
 - Créé et géré entièrement par **Ingrid Andriessens**, professionnelle de la communication (auto-entreprise). Elle gère seule la relation client, la direction créative et toute la partie technique. Ne jamais lui suggérer de déléguer à un développeur.
 - Activité complémentaire à ses autres activités.
 - **Différenciation** : l'ancrage local en pays catalan, une interlocutrice unique qui s'occupe de tout.
-- **Règle permanente (demandée par Ingrid, à ne plus jamais oublier)** : ne JAMAIS mettre en avant les langues / le multilingue comme argument ou avantage dans la communication (accroches, bios, posts, épingles, e-mails, pages, descriptions SEO). La version multilingue reste une option factuelle de l'offre, mais on ne la valorise pas.
+- **Règle permanente (demandée par Ingrid, à ne plus jamais oublier)** : ne JAMAIS mettre en avant les langues / le multilingue comme argument ou avantage dans la communication (accroches, bios, posts, épingles, e-mails, pages, descriptions SEO). La version multilingue reste une option factuelle de l'offre, mais on ne la valorise pas dans les nouveaux contenus. Les mentions déjà présentes sur le site et ailleurs restent en place (choix d'Ingrid du 3 décembre 2026) : ne pas les retirer.
 - **Acquisition** : digital d'abord (SEO + Instagram @casori.mariages), plus des partenariats B2B (apport d'affaires avec commission, ou échange de recommandations).
 
 ## 2. Identité de marque (constantes non négociables)
