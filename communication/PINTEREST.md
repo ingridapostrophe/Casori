@@ -28,3 +28,14 @@ Règles :
 - Catégorie : Mariage. Choisir une couverture soignée pour chaque tableau.
 - Épingles : 1000x1500, titre avec mots-clés (ex. « Site de mariage élégant - modèle Floral »), description de 2-3 phrases naturelles, lien vers la page de casori.fr la plus juste.
 - Réutiliser les visuels Instagram de la semaine. Pas d'image générée par IA, pas de vrai couple sans accord.
+
+## Fonctionnement (validé le 3 décembre 2026)
+
+- Ingrid veut intervenir le moins possible. Les épingles sont programmées directement dans Metricool (autoPublish: true, pas de brouillon), une par jour à 20h30, quand leur format et leurs textes reprennent un modèle déjà validé. Un nouveau format ou une nouvelle accroche est d'abord montré à Ingrid.
+- Images : dossier Drive « Casorí - Pinterest » (id 1XrozNd5QamboUEKfEPAeuuAyxhgGdxFT), partagé par Ingrid en « tous ceux qui ont le lien » (nécessaire pour Metricool). Y déposer chaque nouvelle épingle.
+- Tableau « Site de mariage » : boardId 219339513041304948. Les autres tableaux sont créés par Ingrid au moment où leurs épingles sont prêtes (Metricool ne crée pas de tableau) : la prévenir.
+- Noter chaque épingle dans `data/suivi/publications` du tableau de bord (reseau Pinterest, statut programmée puis publiée).
+
+## Publié
+
+- 4 au 8 décembre 2026 : série des 5 univers (Floral, Tramonto, Minimalist, Dolce Vita, Catalan) dans « Site de mariage », lien casori.fr/formules.html.
