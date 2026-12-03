@@ -1,9 +1,9 @@
 # Tâche programmée « Casorí - rendez-vous du lundi »
 
-À créer par Ingrid depuis claude.ai (les connecteurs ne peuvent être attachés que depuis l'interface).
+Tâche trig_011aHkpYYFDxcsFS3tVrwrVv : chaque lundi à 9h (heure de Paris), elle relance la conversation Claude Code d'origine, qui a déjà les connecteurs. Rien à faire côté claude.ai.
 
 - Nom : Casorí - rendez-vous du lundi
-- Quand : chaque lundi à 7h43 (heure de Paris)
+- Quand : chaque lundi à 9h (heure de Paris)
 - Dépôt : ingridapostrophe/Casori
 - Environnement : casori
 - Connecteurs : Metricool Social Media Management, Stripe, Google Drive, Canva (+ Gmail si souhaité)
