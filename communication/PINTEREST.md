@@ -1,7 +1,7 @@
 # Pinterest Casorí
 
 Compte relié à Metricool (marque 7044287). Langue : français. Tirets simples uniquement.
-Rappel : on ne met pas en avant les langues comme argument.
+Rappel : on ne met pas en avant les langues comme argument. Pinterest vise un public national : le local (Perpignan, pays catalan) reste discret, une touche d'authenticité, pas l'argument principal.
 
 ## Profil
 
@@ -10,7 +10,7 @@ Rappel : on ne met pas en avant les langues comme argument.
 - Site : https://casori.fr (à revendiquer : Paramètres > Comptes revendiqués > Site web > balise HTML).
 - Bio :
 
-> Faire-part et sites de mariage sur mesure, créés à Perpignan pour les couples qui se marient en pays catalan. Ici : inspirations de faire-part, palettes de couleurs, idées de papeterie et conseils pour organiser votre mariage sereinement. Envie d'un site de mariage simple et joli ? Créez-le en ligne avec l'Atelier Casorí, dès 49 €.
+> Faire-part et sites de mariage sur mesure. Ici : inspirations de faire-part, palettes de couleurs, idées de papeterie et conseils pour organiser votre mariage sereinement. Envie d'un site de mariage simple et joli ? Créez-le vous-mêmes en ligne avec l'Atelier Casorí, dès 49 €. Fait avec soin à Perpignan.
 
 ## Tableaux (dans cet ordre sur le profil)
 
@@ -18,7 +18,7 @@ Rappel : on ne met pas en avant les langues comme argument.
 |---|---|---|---|---|
 | 1 | Site de mariage | Inspirations de sites de mariage élégants : programme de la journée, plan d'accès, hébergements et réponses des invités, au même endroit. Idées pour créer le site de votre mariage. | Captures des 5 univers (Minimalist, Dolce Vita, Floral, Catalan, Tramonto), aperçus de l'Atelier, avant/après | casori.fr/formules.html ou casori.fr/atelier/ |
 | 2 | Faire-part de mariage | Idées de faire-part de mariage élégants, papier et digital, assortis au site du mariage. Inspirations pour annoncer votre mariage avec style. | Faire-part papier et digitaux d'Ingrid, détails de papeterie | casori.fr/formules.html |
-| 3 | Mariage en pays catalan | Se marier à Perpignan et dans les Pyrénées-Orientales : lieux de réception, couleurs, traditions et inspirations catalanes pour un mariage qui vous ressemble. | Univers Catalan, lieux d'ici (photos créditées), épingles des domaines partenaires | casori.fr |
+| 3 | Mariage méditerranéen | Un mariage sous le soleil du Sud : couleurs chaudes, oliviers, bougainvilliers, inspirations catalanes et italiennes pour une fête qui vous ressemble. | Univers Catalan, Dolce Vita et Tramonto, motifs olivier et bougainvillier, lieux d'ici (photos créditées) | casori.fr |
 | 4 | Palettes de couleurs mariage | Palettes de couleurs pour un mariage harmonieux : bordeaux et champagne, vert sauge, terracotta, bleu et soleil... Trouvez les teintes de votre faire-part et de votre décoration. | Les palettes de l'Atelier et des univers, une épingle par palette | casori.fr/atelier/ |
 | 5 | Organiser son mariage | Checklists, rétroplanning et conseils pratiques pour préparer son mariage sereinement, de la demande au jour J. | Carrousels conseils d'Instagram, checklists | casori.fr ou page-guide du site |
 | 6 | Papeterie de mariage (facultatif) | Menus, marque-places, plans de table et papeterie de mariage assortie à votre faire-part. | Menus papier, papeterie du jour J | casori.fr/formules.html |
