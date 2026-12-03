@@ -1,0 +1,23 @@
+@font-face { font-family: "Fraunces"; src: url("Fraunces.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Fraunces"; src: url("Fraunces-Italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "Inter"; src: url("Inter.woff2") format("woff2"); font-weight: 100 900; }
+:root { --or: #B8925A; --creme: #FBF8F3; --encre: #1A1A1A; --gris: #6E655A; --trait: #ECE4D7; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #ddd; font-family: "Inter", sans-serif; color: var(--encre); }
+.pin { width: 1000px; height: 1500px; background: var(--creme); position: relative; padding: 120px 100px; margin-bottom: 20px; display: flex; flex-direction: column; }
+.pin::before { content: ""; position: absolute; inset: 34px; border: 1.5px solid rgba(184,146,90,.45); }
+.sur { font-size: 26px; letter-spacing: .28em; text-transform: uppercase; color: var(--or); font-weight: 600; text-align: center; }
+h1 { font-family: "Fraunces", serif; font-weight: 400; font-size: 86px; line-height: 1.05; text-align: center; margin-top: 28px; }
+h1 em { font-style: italic; color: var(--or); }
+ol { list-style: none; margin-top: 70px; counter-reset: n; }
+ol li { counter-increment: n; display: flex; gap: 34px; padding: 30px 0; border-top: 1.5px solid var(--trait); align-items: baseline; }
+ol li:last-child { border-bottom: 1.5px solid var(--trait); }
+ol li::before { content: counter(n); font-family: "Fraunces", serif; font-style: italic; font-size: 60px; color: var(--or); width: 46px; flex: none; }
+ol.tl li::before { display: none; }
+.quand { font-family: "Fraunces", serif; font-style: italic; font-size: 44px; color: var(--or); width: 260px; flex: none; }
+li strong { font-family: "Fraunces", serif; font-weight: 500; font-size: 42px; display: block; }
+li span { font-size: 28px; color: var(--gris); line-height: 1.4; display: block; margin-top: 6px; }
+.pied { position: absolute; bottom: 80px; left: 0; right: 0; text-align: center; }
+.logo { font-family: "Fraunces", serif; font-weight: 700; font-size: 40px; }
+.logo span { color: var(--or); }
+.url { font-size: 24px; letter-spacing: .12em; color: var(--gris); margin-top: 8px; }
