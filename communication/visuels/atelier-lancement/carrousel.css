@@ -59,3 +59,4 @@ h1 em, h2 em { font-style: italic; color: var(--or); }
 .s5 h2 { margin-top: 40px; }
 .lien { margin-top: 80px; font-size: 40px; font-weight: 600; letter-spacing: .04em; border-bottom: 2px solid var(--or); padding-bottom: 10px; }
 .bio { margin-top: 26px; font-size: 26px; letter-spacing: .2em; text-transform: uppercase; color: var(--or); }
+.s3 .quatre { margin-top: auto; } .s3 .note { margin-bottom: auto; padding-bottom: 60px; }
