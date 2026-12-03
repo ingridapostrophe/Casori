@@ -59,6 +59,11 @@ Configurateur en ligne : le couple crée son site seul, avec aperçu en direct, 
 - Un seul mot pour le produit : « site de mariage » (« faire-part » réservé au papier), dans les 4 langues (EN website, ES web de boda, CA web de casament - catalan à faire relire). Les supports imprimés (roll-up, cartes) disent encore « mini-sites ».
 - Page Formules : titre « Deux façons de raconter votre mariage » avec sous-titre sur les deux chemins (FR) ; « Trois façons » dans les autres langues, où l'Atelier n'existe pas encore. « Comment ça se passe » précisé « Pour nos formules accompagnées ». FAQ de l'Atelier : les univers sont réservés aux formules accompagnées.
 
+## Référencement (03/12/2026)
+- PageSpeed : 93 / 92 / 100 / 100 (mobile et ordinateur). Problème principal : confusion de « casori » avec la marque COSORI dans Google.
+- Fiche Google Business : description (version B modifiée par Ingrid), téléphone, horaires, photo du stand ajoutés. Restent : services, produit Atelier, profil Instagram, photos, zone desservie (masquer l'adresse si pas de réception à domicile), avis des couples (message type rédigé).
+- Proposé, en attente de validation : nouveaux titres et descriptions des pages (tableau dans la conversation), données structurées (LocalBusiness + offres + FAQ, alternateName « Casori »), aperçu de partage, llms.txt, Bing Webmaster Tools. Plus tard : pages-guides.
+
 ## Ouvert
 - Vérifier la licence des visuels issus de Canva.
 - Valider la maquette complète avant de passer au code.
