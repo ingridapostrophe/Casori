@@ -31,11 +31,12 @@ Règles :
 
 ## Fonctionnement (validé le 3 décembre 2026)
 
-- Ingrid veut intervenir le moins possible. Les épingles sont programmées directement dans Metricool (autoPublish: true, pas de brouillon), une par jour à 20h30, quand leur format et leurs textes reprennent un modèle déjà validé. Un nouveau format ou une nouvelle accroche est d'abord montré à Ingrid.
+- Ingrid veut intervenir le moins possible. Les épingles sont programmées directement dans Metricool (autoPublish: true, pas de brouillon), 2 à 3 par jour (12h30, 17h30, 20h30), quand leur format et leurs textes reprennent un modèle déjà validé. Un nouveau format ou une nouvelle accroche est d'abord montré à Ingrid.
 - Images : dossier Drive « Casorí - Pinterest » (id 1XrozNd5QamboUEKfEPAeuuAyxhgGdxFT), partagé par Ingrid en « tous ceux qui ont le lien » (nécessaire pour Metricool). Y déposer chaque nouvelle épingle.
-- Tableau « Site de mariage » : boardId 219339513041304948. Les autres tableaux sont créés par Ingrid au moment où leurs épingles sont prêtes (Metricool ne crée pas de tableau) : la prévenir.
+- Tableau « Site de mariage » : boardId 219339513041304948. Tableau « Palettes de couleurs mariage » : boardId 219339513041304979. Les autres tableaux sont créés par Ingrid au moment où leurs épingles sont prêtes (Metricool ne crée pas de tableau) : la prévenir.
 - Noter chaque épingle dans `data/suivi/publications` du tableau de bord (reseau Pinterest, statut programmée puis publiée).
 
 ## Publié
 
 - 4 au 8 décembre 2026 : série des 5 univers (Floral, Tramonto, Minimalist, Dolce Vita, Catalan) dans « Site de mariage », lien casori.fr/formules.html.
+- 4 et 5 décembre 2026 : les 4 palettes de l'Atelier (Bordeaux, Sauge, Terracotta, Méditerranée) dans « Palettes de couleurs mariage », lien casori.fr/atelier/. Modèle : `communication/pinterest/palette-modele.html` + `serie-palettes.js` (captures du modèle via `capture-modele.js`).
