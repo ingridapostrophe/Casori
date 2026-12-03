@@ -61,6 +61,8 @@ Chaque lundi, Claude :
 ## Règles
 
 - Rien n'est publié ni envoyé sans la validation d'Ingrid.
+- Ne jamais mettre en avant les langues / le multilingue comme argument (choix permanent d'Ingrid).
+- Pas de rendez-vous physiques proposés aux partenaires : mail, Instagram et recommandations mutuelles.
 - Ingrid préfère ses propres visuels aux images générées : les visuels utilisent ses motifs, ses captures et ses photos, jamais d'image générée par IA sans son accord.
 - Pas de données de vrais couples sans leur accord (sites, photos, prénoms).
 - Infos pratiques (lieux, dates, adresses) : uniquement vérifiées.
