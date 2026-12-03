@@ -53,6 +53,11 @@ Chaque lundi, Claude :
 5. propose une seule action « hors écran » (partenaire, avis, salon), avec le message déjà rédigé ;
 6. envoie un résumé court à Ingrid.
 
+## Outils en place (3 décembre 2026)
+
+- Tableau de bord « Pilotage Casorí » : https://claude.ai/artifact/3Q4cKhc91UWcDhua3tzSie (Instagram via Metricool et commandes via Stripe en direct ; actions, partenaires, publications, avis et contrats dans son stockage `data/suivi/...`).
+- Rendez-vous automatique : tâche programmée « Casorí - rendez-vous du lundi » (trig_01NT9qBogTdmqmvGCkijeADQ), chaque lundi à 7h43 (Paris), dans l'environnement « casori ». Les connecteurs (Metricool, Stripe, Google Drive, Canva) sont à ajouter à la tâche depuis claude.ai.
+
 ## Règles
 
 - Rien n'est publié ni envoyé sans la validation d'Ingrid.
