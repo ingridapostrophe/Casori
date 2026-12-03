@@ -5,7 +5,7 @@ Rappel : on ne met pas en avant les langues comme argument. Pinterest vise un pu
 
 ## Profil
 
-- Photo : une des images de `communication/pinterest/` (profil-A-creme, profil-B-encre ou profil-C-monogramme), 1000x1000, pensée pour le rond de Pinterest.
+- Photo : `communication/pinterest/profil-C-monogramme.png` (choisie par Ingrid le 3 décembre 2026). Profil créé avec la description et les tableaux ci-dessous.
 - Nom affiché : « Casorí · Faire-part et site de mariage » (version courte si trop long : « Casorí · Faire-part mariage »).
 - Site : https://casori.fr (à revendiquer : Paramètres > Comptes revendiqués > Site web > balise HTML).
 - Bio :
