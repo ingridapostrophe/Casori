@@ -14,11 +14,13 @@ Langue : français. Toujours des tirets simples (-), jamais de tirets cadratins.
 
 | Indicateur | Point de mars (31/03/2027) | Fin juin (30/06/2027) |
 |---|---|---|
-| Partenaires actifs (lieux, wedding planners, photographes) | 3 | 6 |
-| Avis Google | 5 | 12 |
-| Abonnés Instagram | 150 | 350 |
-| Commandes de l'Atelier | 5 | 15 |
-| Contrats formules accompagnées | 2 | 5 |
+| Partenaires actifs (lieux, wedding planners, photographes) | 2 | 3 |
+| Avis Google | 3 | 8 |
+| Abonnés Instagram | 80 | 150 |
+| Commandes de l'Atelier | 2 | 6 |
+| Contrats formules accompagnées | 1 | 3 |
+
+Objectifs revus à la baisse le 3 décembre 2026 avec Ingrid (les premiers, 3/5/150/5/2 en mars, étaient irréalistes pour un démarrage). Maréva & Nicolas (projet gratuit) ne compte pas comme contrat.
 
 Saison clé : les demandes en mariage à Noël et au Nouvel An, puis les couples s'organisent de janvier à mars.
 

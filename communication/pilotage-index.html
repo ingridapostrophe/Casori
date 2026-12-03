@@ -1,0 +1,529 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap');
+
+.pc { --serif: 'Fraunces', var(--font-anthropic-serif); --sans: 'Inter', var(--font-anthropic-sans);
+  --ease: cubic-bezier(.2,.7,.2,1);
+  display: grid; gap: calc(var(--cds-gap-xl) * 1.4); font-family: var(--sans); color: var(--color-fg); }
+
+/* Apparition douce des blocs, l'un après l'autre */
+.pc > * { animation: pc-monte .8s var(--ease) both; }
+.pc > *:nth-child(2) { animation-delay: .08s; } .pc > *:nth-child(3) { animation-delay: .16s; }
+.pc > *:nth-child(4) { animation-delay: .24s; } .pc > *:nth-child(5) { animation-delay: .32s; }
+.pc > *:nth-child(6) { animation-delay: .40s; }
+@keyframes pc-monte { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* En-tête */
+.pc-entete { position: relative; overflow: hidden; border-radius: calc(var(--cds-radius) * 2.5);
+  background: var(--color-panel); border: 1px solid var(--color-border-line);
+  padding: clamp(20px, 4vw, 40px); display: grid; grid-template-columns: 1fr auto; gap: var(--cds-gap-xl); align-items: center; }
+.pc-entete-fond { position: absolute; inset: 0; pointer-events: none; }
+.pc-entete-fond svg { width: 100%; height: 100%; display: block; }
+.pc-entete-txt { position: relative; min-width: 0; }
+.pc-logo { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; letter-spacing: .01em; margin: 0 0 var(--cds-gap-sm); }
+.pc-entete h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.05; margin: 0; letter-spacing: -.01em; }
+.pc-entete h1 em { font-style: italic; }
+.pc-resume { color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 0; max-width: 56ch; line-height: 1.5; }
+.pc-compte { position: relative; display: grid; place-items: center; text-align: center; }
+.pc-compte svg { display: block; }
+.pc-compte-centre { position: absolute; inset: 0; display: grid; place-content: center; }
+.pc-compte-n { font-family: var(--serif); font-size: 2.4rem; font-weight: 400; line-height: 1; font-variant-numeric: tabular-nums; }
+.pc-compte-l { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 4px; line-height: 1.3; }
+
+/* Titres de section */
+.pc-section h2 { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; margin: 0 0 4px; display: flex; align-items: center; gap: 12px; }
+.pc-section h2::after { content: ''; flex: 1; height: 1px; background: var(--color-border-line); }
+.pc-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-md); }
+
+/* Cartes objectifs */
+.pc-cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--cds-gap-md); }
+.pc-carte { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2);
+  padding: var(--cds-pad-lg); display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; align-items: center; min-width: 0;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease); }
+.pc-carte:hover { transform: translateY(-3px); box-shadow: 0 10px 28px -14px rgba(0,0,0,.25); }
+.pc-anneau { grid-row: span 2; position: relative; width: 74px; height: 74px; }
+.pc-anneau svg { display: block; transform: rotate(-90deg); }
+.pc-anneau-pct { position: absolute; inset: 0; display: grid; place-items: center; font-size: .78rem; font-variant-numeric: tabular-nums; color: var(--color-fg-muted); }
+.pc-arc { transition: stroke-dashoffset 1.4s var(--ease); }
+.pc-carte-nom { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); align-self: end; }
+.pc-carte-val { font-family: var(--serif); font-size: 2.1rem; line-height: 1; font-variant-numeric: tabular-nums; align-self: start; }
+.pc-carte-val small { font-family: var(--sans); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-left: 4px; }
+.pc-pastille { grid-column: 1 / -1; justify-self: start; font-size: var(--cds-font-size-caption); padding: 2px 10px; border-radius: 99px; border: 1px solid currentColor; margin-top: 6px; }
+.pc-ok { color: var(--color-ok); } .pc-retard { color: var(--color-warn); } .pc-neutre { color: var(--color-fg-muted); }
+
+/* Courbe Instagram */
+.pc-insta { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: var(--cds-gap-md); }
+.pc-graph { position: relative; min-height: 240px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-sm); }
+.pc-graph svg { display: block; width: 100%; }
+.pc-graph .axe text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--sans); }
+.pc-trace { stroke-dasharray: var(--long); stroke-dashoffset: var(--long); animation: pc-trace 1.8s var(--ease) .2s forwards; }
+@keyframes pc-trace { to { stroke-dashoffset: 0; } }
+.pc-aire { opacity: 0; animation: pc-fondu 1.2s ease .9s forwards; }
+.pc-point { transform-box: fill-box; transform-origin: center; animation: pc-pouls 2.4s ease-in-out 2s infinite; }
+@keyframes pc-fondu { to { opacity: 1; } }
+@keyframes pc-pouls { 0%,100% { transform: scale(1); } 50% { transform: scale(1.6); opacity: .55; } }
+.pc-chiffres { display: grid; gap: var(--cds-gap-md); align-content: start; }
+.pc-chiffre { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg); }
+.pc-chiffre-n { font-family: var(--serif); font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pc-chiffre-l { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.pc-bulle { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; }
+
+/* Actions et saisie */
+.pc-deux { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-xl); }
+.pc-bloc { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg); }
+.pc-actions { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pc-actions label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; line-height: 1.45; }
+.pc-actions input { appearance: none; -webkit-appearance: none; flex: none; width: 20px; height: 20px; margin: 1px 0 0; border-radius: 50%;
+  border: 1.5px solid var(--color-fg-muted); display: grid; place-items: center; cursor: pointer; transition: background .25s, border-color .25s; }
+.pc-actions input::after { content: ''; width: 6px; height: 10px; border: solid var(--color-bg); border-width: 0 2px 2px 0; transform: rotate(45deg) scale(0); margin-top: -2px; transition: transform .25s var(--ease); }
+.pc-actions input:checked::after { transform: rotate(45deg) scale(1); }
+.pc-actions input:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.pc-actions span { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1px; background-repeat: no-repeat; background-position: 0 55%; transition: background-size .45s var(--ease), color .3s; }
+.pc-faite { color: var(--color-fg-muted); background-size: 100% 1px !important; }
+.pc-avance { height: 4px; border-radius: 2px; background: var(--cds-chart-grid); overflow: hidden; margin: 0 0 var(--cds-gap-md); }
+.pc-avance div { height: 100%; border-radius: 2px; transition: width .6s var(--ease); }
+.pc-form { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: end; }
+.pc-form label { display: grid; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); flex: 1 1 120px; }
+.pc-form input { font: inherit; color: var(--color-fg); padding: 8px 10px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); min-width: 0; }
+.pc-form input:focus { outline: none; border-color: var(--color-fg); }
+.pc-form button { font: inherit; font-weight: 500; padding: 8px 18px; border-radius: 99px; border: 1px solid var(--color-fg); background: var(--color-fg); color: var(--color-bg); cursor: pointer; transition: transform .2s var(--ease), opacity .2s; }
+.pc-form button:hover { transform: translateY(-1px); opacity: .9; }
+.pc-erreur { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+.pc-vide { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+
+/* Partenaires en colonnes */
+.pc-pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--cds-gap-md); }
+.pc-colonne { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-md, 14px); display: grid; gap: 10px; align-content: start; }
+.pc-colonne-tete { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 8px; border-bottom: 2px solid var(--pc-teinte, var(--color-border-line)); }
+.pc-colonne-tete b { font-weight: 500; font-size: .92rem; }
+.pc-colonne-tete span { font-family: var(--serif); font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+.pc-fiche { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 10px 12px; background: var(--color-bg); display: grid; gap: 3px;
+  animation: pc-monte .6s var(--ease) both; transition: transform .25s var(--ease), border-color .25s; }
+.pc-fiche:hover { transform: translateX(3px); border-color: var(--pc-teinte, var(--color-fg-muted)); }
+.pc-fiche-nom { font-weight: 500; line-height: 1.3; }
+.pc-fiche-type { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.pc-fiche-suite { font-size: var(--cds-font-size-caption); line-height: 1.4; margin-top: 4px; }
+.pc-fiche-date { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-style: italic; }
+.pc-ajout { margin-top: var(--cds-gap-md); }
+
+/* Listes publications et commandes */
+.pc-liste { list-style: none; margin: 0; padding: 0; display: grid; }
+.pc-liste li { display: grid; grid-template-columns: 92px 1fr auto; gap: 12px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--color-border-line); }
+.pc-liste li:last-child { border-bottom: 0; }
+.pc-liste time { font-family: var(--serif); font-variant-numeric: tabular-nums; }
+.pc-liste .pc-meta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+
+@media (max-width: 640px) {
+  .pc-entete { grid-template-columns: 1fr; }
+  .pc-compte { justify-self: start; }
+  .pc-insta { grid-template-columns: 1fr; }
+  .pc-chiffres { grid-template-columns: 1fr 1fr; }
+  .pc-liste li { grid-template-columns: 80px 1fr; }
+  .pc-liste li > :last-child { grid-column: 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pc *, .pc > * { animation: none !important; transition: none !important; }
+  .pc-trace { stroke-dashoffset: 0; } .pc-aire { opacity: 1; }
+}
+</style>
+
+<div class="pc">
+  <header class="pc-entete" id="entete" data-draw="entete"></header>
+
+  <section class="pc-section" id="objectifs">
+    <h2>Objectifs</h2>
+    <p class="pc-note">L'anneau va jusqu'à l'objectif de fin juin 2027. Le petit trait marque l'objectif du 31 mars.</p>
+    <div class="pc-cartes" data-draw="cartes" data-source="progression"></div>
+  </section>
+
+  <section class="pc-section" id="instagram">
+    <h2>Instagram</h2>
+    <p class="pc-note">Compte casori.mariages depuis le 1er décembre, chiffres de Metricool. Le pointillé marque l'objectif de mars (80 abonnés).</p>
+    <div class="pc-insta">
+      <div class="pc-graph" data-draw="courbe" data-source="instagram" data-field="abonnes"></div>
+      <div class="pc-chiffres" data-draw="chiffres" data-source="instagram"></div>
+    </div>
+  </section>
+
+  <div class="pc-deux">
+    <section class="pc-section" id="actions">
+      <h2>Cette semaine</h2>
+      <p class="pc-note">Préparé chaque lundi. Cochez quand c'est fait.</p>
+      <div class="pc-bloc" data-draw="actions" data-source="actions"></div>
+      <p class="pc-erreur" id="actions-erreur" hidden>Ce n'a pas été enregistré. Réessayez.</p>
+    </section>
+
+    <section class="pc-section" id="compteurs">
+      <h2>À saisir</h2>
+      <p class="pc-note">Ce que je ne peux pas lire seul : vos avis Google et vos contrats signés.</p>
+      <div class="pc-bloc">
+        <form class="pc-form" id="form-compteurs">
+          <label for="avis">Avis Google<input id="avis" name="avis" type="number" min="0" step="1" inputmode="numeric"></label>
+          <label for="contrats">Contrats formules<input id="contrats" name="contrats" type="number" min="0" step="1" inputmode="numeric"></label>
+          <button type="submit">Enregistrer</button>
+        </form>
+        <p class="pc-erreur" id="compteurs-erreur" hidden>Ce n'a pas été enregistré. Réessayez.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="pc-section" id="partenaires">
+    <h2>Partenaires</h2>
+    <p class="pc-note">D'après vos échanges par mail. Seuls les partenaires actifs comptent dans l'objectif.</p>
+    <div class="pc-pipeline" data-draw="partenaires" data-source="partenaires"></div>
+    <form class="pc-form pc-ajout" id="form-partenaire">
+      <label for="p-nom">Nouveau contact<input id="p-nom" name="nom" required maxlength="80"></label>
+      <label for="p-type">Type<input id="p-type" name="type" placeholder="Domaine, wedding planner…" maxlength="60"></label>
+      <button type="submit">Ajouter</button>
+    </form>
+    <p class="pc-erreur" id="partenaire-erreur" hidden>Ce n'a pas été enregistré. Réessayez.</p>
+  </section>
+
+  <div class="pc-deux">
+    <section class="pc-section" id="publications">
+      <h2>Publications</h2>
+      <p class="pc-note">Prévues et publiées, Instagram et Pinterest.</p>
+      <div class="pc-bloc"><ul class="pc-liste" data-draw="publications" data-source="publications"></ul></div>
+    </section>
+
+    <section class="pc-section" id="commandes">
+      <h2>Commandes de l'Atelier</h2>
+      <p class="pc-note">Paiements reçus sur Stripe depuis le 1er décembre 2026.</p>
+      <div class="pc-bloc"><ul class="pc-liste" data-draw="commandes" data-source="atelier"></ul></div>
+    </section>
+  </div>
+</div>
+
+<script>
+/* Objectifs choisis par Ingrid (revus le 3 décembre 2026) : mars puis fin juin 2027 */
+dash.loader('instagram', {
+  description: "Metricool renvoie une ligne par jour : abonnés, portée, date (AAAAMMJJ). On garde les jours qui ont un nombre d'abonnés.",
+  fn: ({answer}) => {
+    const rows = (answer && answer.rows) || [];
+    return rows
+      .filter((r) => r[0] !== null && r[0] !== undefined)
+      .map((r) => ({date: r[2].slice(0, 4) + '-' + r[2].slice(4, 6) + '-' + r[2].slice(6, 8), abonnes: Number(r[0]), portee: Number(r[1] || 0)}))
+      .sort((a, b) => a.date.localeCompare(b.date));
+  }
+});
+
+dash.loader('atelier', {
+  description: "Sessions de paiement Stripe terminées : on garde celles qui sont payées, venues des deux liens de l'Atelier (49 € et 59 €).",
+  fn: ({answer}) => {
+    const liens = ['plink_1UgPcCLcrAvLUgp1Q1TK8A9Q', 'plink_1UgPcGLcrAvLUgp1ujQWVz9M'];
+    if (answer && answer.error) throw new Error(answer.error.message || String(answer.error));
+    const rows = ((answer && answer.data) || [])
+      .filter((s) => s.payment_status === 'paid' && liens.includes(s.payment_link))
+      .map((s) => ({date: new Date(s.created * 1000).toISOString().slice(0, 10), reference: s.client_reference_id || s.id, montant: (s.amount_total || 0) / 100}));
+    return {columns: ['date', 'reference', 'montant'], rows, truncated: !!(answer && answer.has_more)};
+  }
+});
+
+dash.calc('progression', {
+  inputs: ['instagram', 'atelier', 'partenaires', 'compteurs'],
+  title: 'Où en sont les objectifs',
+  description: "Valeur actuelle de chaque indicateur, face aux objectifs de mars et de fin juin 2027.",
+  fn: (instagram, atelier, partenaires, compteurs) => {
+    const c = compteurs[0] || {};
+    const dernier = instagram.length ? instagram[instagram.length - 1].abonnes : null;
+    const actuel = {
+      partenaires: partenaires.filter((p) => p.statut === 'partenaire actif').length,
+      avis: c.avis === undefined || c.avis === null ? null : Number(c.avis),
+      abonnes: dernier,
+      atelier: atelier.length,
+      contrats: c.contrats === undefined || c.contrats === null ? null : Number(c.contrats)
+    };
+    return [
+      {indicateur: 'Partenaires actifs', actuel: actuel.partenaires, mars: 2, juin: 3},
+      {indicateur: 'Avis Google', actuel: actuel.avis, mars: 3, juin: 8},
+      {indicateur: 'Abonnés Instagram', actuel: actuel.abonnes, mars: 80, juin: 150},
+      {indicateur: "Commandes de l'Atelier", actuel: actuel.atelier, mars: 2, juin: 6},
+      {indicateur: 'Contrats formules', actuel: actuel.contrats, mars: 1, juin: 3}
+    ];
+  }
+});
+
+/* Outils communs */
+window.PC_DEBUT = Date.UTC(2026, 11, 1);
+window.PC_MARS = Date.UTC(2027, 2, 31);
+window.PC_RYTHME = () => Math.max(0, Math.min(1, (Date.now() - PC_DEBUT) / (PC_MARS - PC_DEBUT)));
+window.PC_CALME = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+window.PC_VUS = window.PC_VUS || new Set();
+/* Fait défiler un nombre de 0 à sa valeur, une seule fois par élément */
+window.pcCompter = (el, cible, cle) => {
+  if (cible === null || cible === undefined || isNaN(cible)) { el.textContent = '-'; return; }
+  if (PC_CALME() || PC_VUS.has(cle)) { el.textContent = cible.toLocaleString('fr-FR'); return; }
+  PC_VUS.add(cle);
+  const t0 = performance.now(), duree = 1300;
+  const pas = (t) => {
+    const k = Math.min(1, (t - t0) / duree), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = Math.round(cible * e).toLocaleString('fr-FR');
+    if (k < 1) requestAnimationFrame(pas);
+  };
+  el.textContent = '0'; requestAnimationFrame(pas);
+};
+/* Lance l'animation d'un arc au prochain affichage */
+window.pcArc = (cercle, cible) => {
+  if (PC_CALME()) { cercle.style.strokeDashoffset = cible; return; }
+  requestAnimationFrame(() => requestAnimationFrame(() => { cercle.style.strokeDashoffset = cible; }));
+};
+const SVGNS = 'http://www.w3.org/2000/svg';
+const pcSvg = (nom, attrs) => { const n = document.createElementNS(SVGNS, nom); for (const k in attrs) n.setAttribute(k, attrs[k]); return n; };
+const pcEl = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt !== undefined) n.textContent = txt; return n; };
+
+dash.draw('entete', (el) => {
+  const or = dash.colors[0];
+  el.replaceChildren();
+  /* Fond : deux anneaux entrelacés en filigrane, comme le logo */
+  const fond = pcEl('div', 'pc-entete-fond');
+  const s = pcSvg('svg', {viewBox: '0 0 600 300', preserveAspectRatio: 'xMaxYMid slice', 'aria-hidden': 'true'});
+  const halo = pcSvg('radialGradient', {id: 'pc-halo', cx: '85%', cy: '20%', r: '70%'});
+  halo.append(pcSvg('stop', {offset: '0', 'stop-color': or, 'stop-opacity': '.18'}), pcSvg('stop', {offset: '1', 'stop-color': or, 'stop-opacity': '0'}));
+  const defs = pcSvg('defs', {}); defs.append(halo); s.append(defs);
+  s.append(pcSvg('rect', {width: 600, height: 300, fill: 'url(#pc-halo)'}));
+  s.append(pcSvg('circle', {cx: 470, cy: 150, r: 120, fill: 'none', stroke: or, 'stroke-opacity': '.16', 'stroke-width': 1.2}));
+  s.append(pcSvg('circle', {cx: 560, cy: 150, r: 120, fill: 'none', stroke: 'currentColor', 'stroke-opacity': '.06', 'stroke-width': 1.2}));
+  fond.append(s);
+
+  const txt = pcEl('div', 'pc-entete-txt');
+  const logo = pcEl('p', 'pc-logo'); logo.append('Casor', Object.assign(pcEl('span', null, 'í'), {style: `color:${or}`}));
+  const h1 = pcEl('h1'); h1.append('Pilotage ', pcEl('em', null, '2027'));
+  const resume = pcEl('p', 'pc-resume');
+  const p = dash.data('progression');
+  const jours = Math.max(0, Math.ceil((PC_MARS - Date.now()) / 864e5));
+  if (p.status === 'ok' && p.data) {
+    const r = PC_RYTHME();
+    const enRetard = p.data.filter((x) => x.actuel !== null && x.actuel < Math.floor(x.mars * r)).map((x) => x.indicateur.toLowerCase());
+    const atteints = p.data.filter((x) => x.actuel !== null && x.actuel >= x.mars).length;
+    resume.textContent = (atteints ? `${atteints} objectif${atteints > 1 ? 's' : ''} de mars déjà atteint${atteints > 1 ? 's' : ''}. ` : '')
+      + (enRetard.length ? `À pousser en priorité : ${enRetard.join(', ')}.` : 'Tout est au rythme prévu.');
+  } else { resume.textContent = 'Les chiffres arrivent…'; }
+  txt.append(logo, h1, resume);
+
+  /* Compte à rebours jusqu'au point de mars, avec un anneau du temps écoulé */
+  const compte = pcEl('div', 'pc-compte');
+  const R = 62, C = 2 * Math.PI * R;
+  const a = pcSvg('svg', {width: 150, height: 150, viewBox: '0 0 150 150', 'aria-hidden': 'true'});
+  a.append(pcSvg('circle', {cx: 75, cy: 75, r: R, fill: 'none', stroke: 'var(--cds-chart-grid)', 'stroke-width': 6}));
+  const arc = pcSvg('circle', {cx: 75, cy: 75, r: R, fill: 'none', stroke: or, 'stroke-width': 6, 'stroke-linecap': 'round',
+    'stroke-dasharray': C, 'stroke-dashoffset': C, transform: 'rotate(-90 75 75)', class: 'pc-arc'});
+  a.append(arc);
+  const centre = pcEl('div', 'pc-compte-centre');
+  const n = pcEl('div', 'pc-compte-n');
+  centre.append(n, pcEl('div', 'pc-compte-l', 'jours avant\nle point de mars'));
+  centre.lastChild.style.whiteSpace = 'pre-line';
+  compte.append(a, centre);
+  el.append(fond, txt, compte);
+  pcArc(arc, C * (1 - PC_RYTHME()));
+  pcCompter(n, jours, 'jours');
+});
+
+dash.draw('cartes', (el) => {
+  const p = dash.data('progression');
+  if (p.status !== 'ok' || !p.data) { el.textContent = p.status === 'error' ? 'Les objectifs n’ont pas pu être calculés.' : ''; return; }
+  const r = PC_RYTHME(), or = dash.colors[0];
+  el.replaceChildren(...p.data.map((x, i) => {
+    const carte = pcEl('div', 'pc-carte'); carte.style.animation = `pc-monte .7s cubic-bezier(.2,.7,.2,1) ${0.1 + i * 0.08}s both`;
+    const part = Math.min(1, (x.actuel || 0) / x.juin);
+    const anneau = pcEl('div', 'pc-anneau');
+    const R = 31, C = 2 * Math.PI * R;
+    const s = pcSvg('svg', {width: 74, height: 74, viewBox: '0 0 74 74', 'aria-hidden': 'true'});
+    s.append(pcSvg('circle', {cx: 37, cy: 37, r: R, fill: 'none', stroke: 'var(--cds-chart-grid)', 'stroke-width': 5}));
+    const arc = pcSvg('circle', {cx: 37, cy: 37, r: R, fill: 'none', stroke: or, 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-dasharray': C, 'stroke-dashoffset': C, class: 'pc-arc'});
+    s.append(arc);
+    const ang = (x.mars / x.juin) * 2 * Math.PI;
+    s.append(pcSvg('line', {x1: 37 + (R - 6) * Math.cos(ang), y1: 37 + (R - 6) * Math.sin(ang), x2: 37 + (R + 6) * Math.cos(ang), y2: 37 + (R + 6) * Math.sin(ang), stroke: 'var(--color-fg)', 'stroke-width': 2}));
+    anneau.append(s, pcEl('div', 'pc-anneau-pct', x.actuel === null ? '' : Math.round(part * 100) + ' %'));
+    const nom = pcEl('div', 'pc-carte-nom', x.indicateur);
+    const val = pcEl('div', 'pc-carte-val');
+    const n = pcEl('span');
+    n.dataset.source = 'progression'; n.dataset.field = 'actuel'; n.dataset.where = 'indicateur=' + encodeURIComponent(x.indicateur);
+    val.append(n, pcEl('small', null, `/ ${x.juin}`));
+    const etat = pcEl('div', 'pc-pastille');
+    if (x.actuel === null) { etat.textContent = 'À saisir'; etat.classList.add('pc-neutre'); }
+    else if (x.actuel >= x.mars) { etat.textContent = 'Mars atteint'; etat.classList.add('pc-ok'); }
+    else if (x.actuel >= Math.floor(x.mars * r)) { etat.textContent = `Au rythme · mars ${x.mars}`; etat.classList.add('pc-ok'); }
+    else { etat.textContent = `Sous le rythme · mars ${x.mars}`; etat.classList.add('pc-retard'); }
+    carte.append(anneau, nom, val, etat);
+    pcArc(arc, C * (1 - part));
+    pcCompter(n, x.actuel, 'carte-' + x.indicateur);
+    return carte;
+  }));
+});
+
+dash.draw('courbe', (el) => {
+  const d = dash.data('instagram');
+  if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Les chiffres Instagram n’ont pas pu être chargés.' : ''; return; }
+  if (!d.data.length) { el.textContent = 'Pas encore de données depuis le 1er décembre.'; return; }
+  const or = dash.colors[0];
+  const rows = d.data.map((r) => ({...r, t: new Date(r.date + 'T12:00:00Z')}));
+  const W = Math.max(280, (el.clientWidth || 600) - 16), H = 230, m = {t: 14, r: 18, b: 26, l: 34};
+  const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.t)).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, Math.max(90, d3.max(rows, (r) => r.abonnes) * 1.1)]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', `Abonnés Instagram : ${rows[rows.length - 1].abonnes} au ${rows[rows.length - 1].date}`);
+  const grad = svg.append('defs').append('linearGradient').attr('id', 'pc-degrade').attr('x1', 0).attr('x2', 0).attr('y1', 0).attr('y2', 1);
+  grad.append('stop').attr('offset', 0).attr('stop-color', or).attr('stop-opacity', .35);
+  grad.append('stop').attr('offset', 1).attr('stop-color', or).attr('stop-opacity', 0);
+  const n = Math.max(2, Math.floor(W / 110)), pas = Math.max(1, Math.ceil(rows.length / n));
+  svg.append('g').attr('class', 'axe').attr('transform', `translate(0,${H - m.b})`)
+    .call(d3.axisBottom(x).tickValues(rows.filter((r, i) => i % pas === 0).map((r) => r.t)).tickFormat(d3.utcFormat('%d/%m')).tickSize(0).tickPadding(8))
+    .call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)'));
+  svg.append('g').attr('class', 'axe').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickPadding(6))
+    .call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'));
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(80)).attr('y2', y(80))
+    .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 5');
+  svg.append('text').attr('x', W - m.r).attr('y', y(80) - 6).attr('text-anchor', 'end').style('fill', 'var(--cds-text-secondary)').style('font-size', 'var(--cds-font-size-caption)').text('objectif mars');
+  const courbe = d3.line().x((r) => x(r.t)).y((r) => y(r.abonnes)).curve(d3.curveMonotoneX);
+  svg.append('path').datum(rows).attr('class', 'pc-aire').attr('fill', 'url(#pc-degrade)')
+    .attr('d', d3.area().x((r) => x(r.t)).y0(H - m.b).y1((r) => y(r.abonnes)).curve(d3.curveMonotoneX));
+  const trace = svg.append('path').datum(rows).attr('class', 'pc-trace').attr('fill', 'none').style('stroke', or).attr('stroke-width', 2.5).attr('stroke-linecap', 'round').attr('d', courbe);
+  const long = trace.node().getTotalLength ? trace.node().getTotalLength() : 1000;
+  trace.style('--long', long);
+  const fin = rows[rows.length - 1];
+  svg.append('circle').attr('class', 'pc-point').attr('cx', x(fin.t)).attr('cy', y(fin.abonnes)).attr('r', 5).style('fill', or).style('opacity', .35);
+  svg.append('circle').attr('cx', x(fin.t)).attr('cy', y(fin.abonnes)).attr('r', 4).style('fill', or);
+  const repere = svg.append('circle').attr('r', 4).style('fill', 'var(--color-panel)').style('stroke', or).attr('stroke-width', 2).style('display', 'none');
+  const bulle = d3.select(el).append('div').attr('class', 'pc-bulle').style('display', 'none');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('pointermove', (ev) => {
+      const [px] = d3.pointer(ev); const t = x.invert(px);
+      const r = rows[Math.min(rows.length - 1, d3.bisector((q) => q.t).center(rows, t))];
+      repere.style('display', null).attr('cx', x(r.t)).attr('cy', y(r.abonnes));
+      bulle.style('display', null).text(`${d3.utcFormat('%d/%m')(r.t)} : ${r.abonnes} abonnés`)
+        .style('left', Math.min(W - 140, x(r.t) + 14) + 'px').style('top', Math.max(0, y(r.abonnes) - 30) + 'px');
+    })
+    .on('pointerleave', () => { bulle.style('display', 'none'); repere.style('display', 'none'); });
+});
+
+dash.draw('chiffres', (el) => {
+  const d = dash.data('instagram');
+  if (d.status !== 'ok' || !d.data.length) { el.replaceChildren(); return; }
+  const rows = d.data, premier = rows[0].abonnes, dernier = rows[rows.length - 1].abonnes;
+  const portee = rows.reduce((s, r) => s + (r.portee || 0), 0);
+  const bloc = (val, lib, cle, prefixe) => {
+    const b = pcEl('div', 'pc-chiffre'); const n = pcEl('div', 'pc-chiffre-n');
+    if (prefixe) { const w = pcEl('span'); n.append(prefixe, w); pcCompter(w, val, cle); } else pcCompter(n, val, cle);
+    b.append(n, pcEl('div', 'pc-chiffre-l', lib)); return b;
+  };
+  const gain = dernier - premier;
+  el.replaceChildren(
+    bloc(dernier, 'abonnés aujourd’hui', 'ig-abonnes'),
+    bloc(Math.abs(gain), 'depuis le 1er décembre', 'ig-gain', gain < 0 ? '−' : '+'),
+    bloc(portee, 'comptes touchés (portée cumulée)', 'ig-portee')
+  );
+});
+
+async function pcEnregistrer(chemin, donnees, erreurId) {
+  let ok = true;
+  try { const db = await claude.use('db'); await db.doc(chemin).set(donnees); } catch (e) { ok = false; }
+  document.querySelectorAll('#' + erreurId).forEach((p) => { p.hidden = ok; });
+}
+
+dash.draw('actions', (el) => {
+  const d = dash.data('actions');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const rows = [...d.data].sort((a, b) => String(b.semaine).localeCompare(String(a.semaine)) || (a.ordre || 0) - (b.ordre || 0));
+  if (!rows.length) { el.replaceChildren(pcEl('p', 'pc-vide', 'Les actions arrivent lundi.')); return; }
+  const derniere = rows[0].semaine, semaine = rows.filter((r) => r.semaine === derniere);
+  const faites = semaine.filter((r) => r.faite).length;
+  const avance = pcEl('div', 'pc-avance'); const barre = pcEl('div'); barre.style.background = dash.colors[0];
+  barre.style.width = (faites / semaine.length) * 100 + '%'; avance.append(barre);
+  const titre = pcEl('p', 'pc-note', `${faites} sur ${semaine.length} faite${faites > 1 ? 's' : ''}`);
+  const ul = pcEl('ul', 'pc-actions');
+  ul.append(...semaine.map((r) => {
+    const li = pcEl('li'); const lab = pcEl('label');
+    const cb = pcEl('input'); cb.type = 'checkbox'; cb.checked = !!r.faite; cb.id = 'action-' + r.id;
+    if (cb.checked) { cb.style.background = dash.colors[0]; cb.style.borderColor = dash.colors[0]; }
+    const txt = pcEl('span', r.faite ? 'pc-faite' : '', r.texte);
+    cb.addEventListener('change', () => {
+      txt.classList.toggle('pc-faite', cb.checked);
+      cb.style.background = cb.checked ? dash.colors[0] : ''; cb.style.borderColor = cb.checked ? dash.colors[0] : '';
+      pcEnregistrer('data/suivi/actions/' + r.id, {semaine: r.semaine, ordre: r.ordre || 0, texte: r.texte, faite: cb.checked}, 'actions-erreur');
+    });
+    lab.append(cb, txt); li.append(lab); return li;
+  }));
+  el.replaceChildren(titre, avance, ul);
+});
+
+dash.draw('partenaires', (el) => {
+  const d = dash.data('partenaires');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const c = dash.colors;
+  const colonnes = [
+    {nom: 'Partenaires actifs', statuts: ['partenaire actif'], teinte: c[0]},
+    {nom: 'En cours', statuts: ['a répondu', 'en discussion', 'recommandation mutuelle'], teinte: c[3] || c[1]},
+    {nom: 'À contacter', statuts: ['à contacter'], teinte: c[4] || c[2]},
+    {nom: 'Sans réponse', statuts: ['contacté, sans réponse', 'contacté'], teinte: 'var(--color-fg-muted)'}
+  ];
+  const ranges = (p) => colonnes.findIndex((col) => col.statuts.includes(p.statut));
+  let k = 0;
+  el.replaceChildren(...colonnes.map((col, i) => {
+    const liste = d.data.filter((p) => { const j = ranges(p); return j === i || (j === -1 && i === 2); });
+    const bloc = pcEl('div', 'pc-colonne'); bloc.style.setProperty('--pc-teinte', col.teinte);
+    const tete = pcEl('div', 'pc-colonne-tete'); tete.append(pcEl('b', null, col.nom), pcEl('span', null, String(liste.length)));
+    bloc.append(tete);
+    if (!liste.length) bloc.append(pcEl('p', 'pc-vide', 'Personne pour l’instant.'));
+    liste.forEach((p) => {
+      const f = pcEl('div', 'pc-fiche'); f.style.animationDelay = (0.05 * k++) + 's';
+      f.dataset.source = 'partenaires'; f.dataset.where = 'id=' + encodeURIComponent(p.id);
+      f.append(pcEl('div', 'pc-fiche-nom', p.nom));
+      if (p.type) f.append(pcEl('div', 'pc-fiche-type', p.type));
+      if (p.statut && col.statuts.length > 1) f.append(pcEl('div', 'pc-fiche-type', p.statut));
+      if (p.contact) f.append(pcEl('div', 'pc-fiche-date', p.contact));
+      if (p.prochaine && p.prochaine !== '-') { const s = pcEl('div', 'pc-fiche-suite', '→ ' + p.prochaine); f.append(s); }
+      bloc.append(f);
+    });
+    return bloc;
+  }));
+});
+
+const pcDate = (iso) => iso ? d3.utcFormat('%d/%m/%y')(new Date(iso + 'T12:00:00Z')) : '';
+
+dash.draw('publications', (el) => {
+  const d = dash.data('publications');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  if (!d.data.length) { el.replaceChildren(pcEl('li', 'pc-vide', 'Les publications de la semaine apparaîtront ici lundi.')); el.firstChild.style.display = 'block'; return; }
+  el.replaceChildren(...[...d.data].sort((a, b) => String(b.date).localeCompare(String(a.date))).map((p) => {
+    const li = pcEl('li'); li.dataset.source = 'publications'; li.dataset.where = 'id=' + encodeURIComponent(p.id);
+    const t = pcEl('time', null, pcDate(p.date));
+    const sujet = pcEl('div'); sujet.append(pcEl('div', null, p.sujet || ''), pcEl('div', 'pc-meta', p.reseau || ''));
+    li.append(t, sujet, pcEl('span', 'pc-meta', p.statut || '')); return li;
+  }));
+});
+
+dash.draw('commandes', (el) => {
+  const d = dash.data('atelier');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  if (!d.data.length) { el.replaceChildren(pcEl('li', 'pc-vide', 'Pas encore de commande payée depuis le 1er décembre.')); el.firstChild.style.display = 'block'; return; }
+  el.replaceChildren(...[...d.data].sort((a, b) => b.date.localeCompare(a.date)).map((c) => {
+    const li = pcEl('li'); li.dataset.source = 'atelier'; li.dataset.where = 'reference=' + encodeURIComponent(c.reference);
+    li.append(pcEl('time', null, pcDate(c.date)), pcEl('div', null, c.reference), pcEl('span', null, c.montant + ' €'));
+    return li;
+  }));
+});
+
+/* Formulaires : saisie des compteurs et ajout d'un partenaire */
+dash.onData(() => {
+  const c = dash.data('compteurs');
+  if (c.status !== 'ok') return;
+  const v = c.data[0] || {};
+  document.querySelectorAll('#avis').forEach((i) => { if (document.activeElement !== i) i.value = v.avis ?? ''; });
+  document.querySelectorAll('#contrats').forEach((i) => { if (document.activeElement !== i) i.value = v.contrats ?? ''; });
+});
+document.querySelectorAll('#form-compteurs').forEach((f) => f.addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  const avis = Number(f.elements.avis.value || 0), contrats = Number(f.elements.contrats.value || 0);
+  pcEnregistrer('data/suivi/compteurs/valeurs', {avis, contrats, maj: new Date().toISOString().slice(0, 10)}, 'compteurs-erreur');
+}));
+document.querySelectorAll('#form-partenaire').forEach((f) => f.addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const nom = f.elements.nom.value.trim(); if (!nom) return;
+  let ok = true;
+  try { const db = await claude.use('db'); await db.collection('data/suivi/partenaires').add({nom, type: f.elements.type.value.trim(), statut: 'à contacter', prochaine: 'Premier message'}); f.reset(); }
+  catch (e) { ok = false; }
+  document.querySelectorAll('#partenaire-erreur').forEach((p) => { p.hidden = ok; });
+}));
+</script>
