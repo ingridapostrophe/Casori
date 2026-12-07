@@ -1,0 +1,20 @@
+@font-face { font-family: "Fraunces"; src: url("../atelier-lancement/Fraunces.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Fraunces"; src: url("../atelier-lancement/Fraunces-Italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "Inter"; src: url("../atelier-lancement/Inter.woff2") format("woff2"); font-weight: 100 900; }
+:root { --or: #B8925A; --creme: #FBF8F3; --encre: #1A1A1A; --gris: #6E655A; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+body { font-family: "Inter", sans-serif; color: var(--encre); }
+.cadre { width: 1080px; height: 1920px; display: flex; flex-direction: column; text-align: center; }
+.haut, .bas { background: var(--creme); }
+.haut { height: 600px; padding-top: 190px; }
+.trou { height: 760px; }
+.bas { flex: 1; padding-top: 90px; }
+.sur { font-size: 28px; letter-spacing: .28em; text-transform: uppercase; color: var(--or); font-weight: 600; }
+h1 { font-family: "Fraunces", serif; font-weight: 400; font-size: 82px; line-height: 1.05; margin-top: 26px; }
+h1 em { color: var(--or); }
+.sous { font-size: 32px; color: var(--gris); margin-top: 28px; }
+.prix { font-family: "Fraunces", serif; font-size: 56px; color: var(--or); }
+.lien { margin: 34px auto 0; display: inline-block; font-size: 38px; font-weight: 600; letter-spacing: .04em; border-bottom: 2px solid var(--or); padding-bottom: 8px; }
+.logo { font-family: "Fraunces", serif; font-weight: 700; font-size: 40px; margin-top: 90px; }
+.logo span { color: var(--or); }

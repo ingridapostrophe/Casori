@@ -12,9 +12,10 @@
 
 | Date | Sujet | Statut |
 |---|---|---|
-| 04/12/2026 10h | Carrousel lancement de l'Atelier (5 visuels, `visuels/atelier-lancement/`) | programmée (Metricool, auto) |
+| 04/12/2026 10h | Carrousel lancement de l'Atelier (5 visuels, `visuels/atelier-lancement/`) | publiée - portée 24, 107 vues, 8 j'aime, 2 partages |
+| 09/12/2026 10h | Reel de l'Atelier (`visuels/reel-atelier/`, enregistrer.js + monter.sh) | brouillon Metricool, à valider |
+| 11/12/2026 10h | Carrousel conseil « Quand envoyer ses faire-part ? » (`visuels/conseil-faire-part/`) | brouillon Metricool, à valider |
 
 ## À venir
 
-- Reel de l'Atelier (vidéo d'écran ~20 s) : à préparer au rendez-vous du 7 décembre.
 - Post faire-part passeport « Alice & Jean-Pierre » : en attente de l'accord du couple (Ingrid les voit le samedi 5 décembre). Sinon, masquer prénoms et date.

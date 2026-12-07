@@ -35,6 +35,8 @@ Avant tout, lis dans le dépôt : `CLAUDE.md`, `communication/STRATEGIE.md` (str
 
 4. Résumé final pour Ingrid, court et clair : les chiffres de la semaine face aux objectifs (mars puis fin juin), les publications prêtes à valider avec le lien Metricool, l'action de la semaine et son message prêt à copier, et ce que tu n'as pas pu faire. Elle doit pouvoir tout valider en 20 minutes.
 
-## À faire au prochain rendez-vous (7 décembre)
+## Modèles réutilisables
 
-- Préparer un Reel de l'Atelier (vidéo d'écran ~20 s : saisie de deux prénoms, choix d'une palette et d'un motif, le site se construit en direct). Validé dans le principe par Ingrid le 3 décembre, à lui montrer avant planification.
+- Reel Atelier : `visuels/reel-atelier/enregistrer.js` (vidéo d'écran du configurateur en ligne, couple fictif) puis `monter.sh` (cadre vertical 1080x1920).
+- Carrousel conseil : `visuels/conseil-faire-part/` (couverture, une étape par visuel, conclusion sur fond encre), rendu avec `visuels/rendu-carrousel.js`.
+- Épingles conseils : `pinterest/conseils/` (rendu.js).
