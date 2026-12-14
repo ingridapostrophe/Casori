@@ -42,3 +42,4 @@ Règles :
 - 4 et 5 décembre 2026 : les 4 palettes de l'Atelier (Bordeaux, Sauge, Terracotta, Méditerranée) dans « Palettes de couleurs mariage », lien casori.fr/atelier/. Modèle : `communication/pinterest/palette-modele.html` + `serie-palettes.js` (captures du modèle via `capture-modele.js`).
 - Conseils (autoPublish) : Quand envoyer ses faire-part 04/12 15h (Organiser son mariage, lien formules) ; Que mettre sur son site de mariage 05/12 15h (Site de mariage, lien atelier) ; Rétroplanning 06/12 12h30 (Organiser son mariage, lien atelier).
 - Conseils (autoPublish) : Que mettre dans son faire-part 08/12 15h (Organiser son mariage, lien formules) ; Un mois avant le jour J 10/12 15h (Organiser son mariage, lien atelier).
+- Conseils (autoPublish) : Plan de table, 5 astuces 15/12 17h30 ; Liste des invités, par où commencer ? 17/12 17h30 (Organiser son mariage, lien atelier).

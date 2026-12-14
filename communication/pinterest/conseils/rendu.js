@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
   await p.goto('file://' + d + '/conseils.html');
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(400);
-  const n = ['quand-envoyer-faire-part', 'que-mettre-site-mariage', 'retroplanning-mariage', 'que-mettre-faire-part', 'un-mois-avant'];
+  const n = ['quand-envoyer-faire-part', 'que-mettre-site-mariage', 'retroplanning-mariage', 'que-mettre-faire-part', 'un-mois-avant', 'plan-de-table', 'liste-invites'];
   const s = await p.$$('.pin');
   for (let i = 0; i < s.length; i++) await s[i].screenshot({ path: `${d}/epingle-${n[i]}.png` });
   await b.close();

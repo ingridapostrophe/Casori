@@ -1,0 +1,39 @@
+@font-face { font-family: "Fraunces"; src: url("../atelier-lancement/Fraunces.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Fraunces"; src: url("../atelier-lancement/Fraunces-Italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "Inter"; src: url("../atelier-lancement/Inter.woff2") format("woff2"); font-weight: 100 900; }
+
+:root { --or: #B8925A; --creme: #FBF8F3; --encre: #1A1A1A; --gris: #6E655A; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #ddd; font-family: "Inter", sans-serif; color: var(--encre); }
+
+.slide {
+  width: 1080px; height: 1350px; position: relative; overflow: hidden;
+  background: var(--creme); padding: 110px; margin-bottom: 20px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+}
+.slide::before { content: ""; position: absolute; inset: 36px; border: 1.5px solid rgba(184,146,90,.45); pointer-events: none; }
+
+.sur { font-size: 26px; letter-spacing: .28em; text-transform: uppercase; color: var(--or); font-weight: 600; }
+h1, h2 { font-family: "Fraunces", serif; font-weight: 400; line-height: 1.05; }
+h1 { font-size: 128px; margin-top: 34px; }
+h2 { font-size: 92px; margin-top: 24px; }
+h1 em, h2 em { font-style: italic; color: var(--or); }
+.sous { font-family: "Fraunces", serif; font-style: italic; font-size: 48px; margin-top: 44px; color: var(--gris); }
+.texte { font-size: 38px; line-height: 1.45; margin-top: 44px; max-width: 780px; }
+
+.swipe { position: absolute; right: 80px; bottom: 76px; font-size: 24px; color: var(--gris); }
+.logo { position: absolute; bottom: 70px; left: 0; right: 0; font-family: "Fraunces", serif; font-weight: 700; font-size: 34px; }
+.logo span { color: var(--or); }
+
+/* un univers par visuel */
+.univ { justify-content: flex-start; padding-top: 90px; }
+.phone { width: 470px; height: 900px; background: #111; border-radius: 60px; padding: 16px; box-shadow: 0 30px 60px rgba(26,26,26,.18); }
+.screen { width: 100%; height: 100%; border-radius: 46px; overflow: hidden; background: #fff; }
+.screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.nom { font-family: "Fraunces", serif; font-size: 72px; margin-top: 50px; line-height: 1; }
+.ligne { font-family: "Fraunces", serif; font-style: italic; font-size: 40px; color: var(--or); margin-top: 18px; }
+
+.fin { background: var(--encre); color: var(--creme); }
+.fin::before { border-color: rgba(184,146,90,.6); }
+.fin .texte { color: #D9D1C4; }
+.lien { margin-top: 60px; font-size: 40px; font-weight: 600; letter-spacing: .04em; border-bottom: 2px solid var(--or); padding-bottom: 10px; }
