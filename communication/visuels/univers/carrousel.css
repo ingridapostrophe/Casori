@@ -34,7 +34,7 @@ h1 em, h2 em { font-style: italic; color: var(--or); }
 .ligne { font-family: "Fraunces", serif; font-style: italic; font-size: 40px; color: var(--or); margin-top: 18px; }
 
 /* visuel sombre : couverture ou conclusion selon l'alternance du feed */
-.sombre { background: var(--encre); color: var(--creme); }
+.sombre { background: #000; color: var(--creme); }
 .sombre::before { border-color: rgba(184,146,90,.6); }
 .sombre .texte, .sombre .sous, .sombre .swipe { color: #D9D1C4; }
 .lien { margin-top: 60px; font-size: 40px; font-weight: 600; letter-spacing: .04em; border-bottom: 2px solid var(--or); padding-bottom: 10px; }

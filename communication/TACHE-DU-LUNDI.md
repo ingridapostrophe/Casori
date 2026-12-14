@@ -37,6 +37,8 @@ Avant tout, lis dans le dépôt : `CLAUDE.md`, `communication/STRATEGIE.md` (str
 
 ## Modèles réutilisables
 
+- **Rythme du feed Instagram (choix d'Ingrid, 14/12) :** deux couvertures crème, puis une noire, en boucle (vue grille : une colonne noire). La couverture noire est en noir pur #000000 (comme le logo noir déjà publié), et ce carrousel se termine par une slide crème. Avant chaque nouvelle publication, compter les dernières couvertures pour savoir si c'est le tour du noir. Le 16/12 (« 5 univers ») est noir : les deux suivantes sont crème, la troisième noire.
+
 - Reel Atelier : `visuels/reel-atelier/enregistrer.js` (vidéo d'écran du configurateur en ligne, couple fictif) puis `monter.sh` (cadre vertical 1080x1920).
 - Carrousel conseil : `visuels/conseil-faire-part/` (couverture, une étape par visuel, conclusion sur fond encre), rendu avec `visuels/rendu-carrousel.js`.
 - Épingles conseils : `pinterest/conseils/` (rendu.js).
